@@ -1,0 +1,17 @@
+{
+  "name": "linksentry",
+  "version": "1.0.0",
+  "description": "CLI to validate links in Markdown files and report broken or redirected URLs.",
+  "type": "module",
+  "bin": {
+    "linksentry": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/*.js test/*.js",
+    "start": "node src/cli.js"
+  },
+  "keywords": ["markdown", "links", "validator", "cli"],
+  "author": "Thomas20090425",
+  "license": "MIT"
+}
